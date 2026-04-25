@@ -1,0 +1,9 @@
+var m ="yasasin turkmenistan"
+function a(parametre) {
+slg=''
+for(i=0;i<parametre.length;i++){
+slg=slg+parametre[i]
+alert(slg)
+}}
+
+a(m)
